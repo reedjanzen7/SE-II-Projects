@@ -128,7 +128,7 @@
 
 ### US-8.2: Editing a invoice
 
-#### Scenario: Project manager or clerk edits a invoice un non approved or invoiced invoice
+#### Scenario: Project manager or clerk edits a invoice a non approved or invoiced invoice
 *   **Given** they log onto the data base
 *   **When** they go to edit the invoice
 *   **Then** they can go the edit screen
