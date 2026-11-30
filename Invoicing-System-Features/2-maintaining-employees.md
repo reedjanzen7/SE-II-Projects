@@ -1,6 +1,6 @@
 # Feature: maintaining employees
 
-**Feature ID:** 2               // Should an employee be able to manage their own stuff?
+**Feature ID:** 2              
 **Branch pattern:** `feature/2-mainaining-the-employees`  
 **Status:** Draft  
 **Created:** 11/23/2026 
