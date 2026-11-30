@@ -1,4 +1,4 @@
-# Feature: maintaining project time // needs to be finished
+# Feature: maintaining project time
 
 **Feature ID:** 7
 **Branch pattern:** `feature/7-mainaining-project-time`  
@@ -39,28 +39,39 @@
 **Independent test:** The company needs accurately know how much time was spent on a project to charge cost correctly
 **Acceptance scenarios:** see US-7.3 under Acceptance Criteria
 
+### US-7.4: Approving or denying project time
+**As a** project manager
+**I want to** be able to approve or deny an employees project time
+**So that** the employees can have a accurate tract of project time so that invoices look correct
+
+**Priority:** P1  
+**Independent test:** The company needs accurately know how much time was spent on a project to charge cost correctly in invoice
+**Acceptance scenarios:** see US-7.4 under Acceptance Criteria
+
 ---
 
 ## Requirements
 
 ### Functional Requirements
 
-- **FR-001**: System MUST be able to maintain the project roles 
-- **FR-002**: All users MUST NOT be able to maintain project roles
+- **FR-001**: System MUST be able to maintain the project times 
+- **FR-002**: All users MUST be able to maintain their project time
+- **FR-003**: If time is not submited, system MUST send an email to the employee to remind them.
 
 ---
 
 ## Assumptions
 
 - The invoicing company has a way to manage paying employees
-- The project roles need to be able to be maintained becuase there maybe a need to change them for different projects
+- Employees won't forget the work they have done
+- Project manager must be able to approve their time
 
 ---
 
 ## Edge Cases
 
-- Empty required field → keeps the previous data for that field and alerts user that it was blank 
-- Cross-user access → they aren't able to access the maintaining company page
+- Empty required field → Alerts the user and requests new input
+- Cross-user access → they aren't able to access the maintaining that users project time
 - Duplicate / invalid input → prompt info to be re-written
 
 ---
@@ -69,13 +80,13 @@
 
 - **SC-001**: Every Gherkin scenario has at least one automated test before merge
 - **SC-002**: Everyone can see their own project role
-- **SC-003**: Only higher level eployees, like project leads can edit the project roles
+- **SC-003**: Employees or managers can only edit their own time or people under them
 
 ---
 
 ## Key Entities
 
-- **rate**: The rate that this role is getting paid for this project
+- **hours**: The time they have worked on the project
 
 ---
 
@@ -94,54 +105,66 @@
 
 
 ### Associations
-- role : The role that this project role is based off of
-- project : The project this role is for
+- project_role_assignment :This has the employee and project role information in it
+- project : The project this project time is for
 
 ---
 
 ## Acceptance Criteria
 
-### US-6.1: Adding project roles
+### US-7.1: Adding project time
 
-#### Scenario: A clerk or high level employee tries to add a project role
+#### Scenario: A employee logs on to add their time
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can add a project role
+*   **When** they go to add their time
+*   **Then** they can add it and submit it to get approved
 
-#### Scenario: Lower level employee tries to add a project role
+#### Scenario: A employee tries to add someone elses time
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for project roles
+*   **When** they go to to the screen to add someones elses time
+*   **Then** they can only add their own time
 
-### US-6.2: Editing roles
+### US-7.2: Editing project time
 
-#### Scenario: A clerk or high level employee tries to edit a project role
+#### Scenario: A employee logs on to edit their time
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can edit a project role
+*   **When** they go to edit their time
+*   **Then** they can edit it and re-submit it to get approved
 
-#### Scenario: Lower level employee tries to edit a project role
+#### Scenario: A employee tries to edit someone elses time
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for project roles
+*   **When** they go to to the screen to edit someones elses time
+*   **Then** they can only edit their own time
 
-### US-6.3: Archiving roles
+### US-7.3: Removing project time
 
-#### Scenario: A clerk or high level employee tries to archive a project role
+#### Scenario: A employee logs on to remove their time after making a mistake
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can edit a project role
+*   **When** they go to delete their time
+*   **Then** they can remove it and make a new one
 
-#### Scenario: Lower level employee tries to archive a project role
+#### Scenario: A employee tries to remove someone elses time
 *   **Given** the employee logs onto the data base
-*   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for project roles
+*   **When** they go to to the screen to delete someones elses time
+*   **Then** they can only delete their own time
 
+### US-7.4: Approving or denying project time
+
+#### Scenario: Project manager tries to approve/deny project time
+*   **Given** the project manager logs onto the data base
+*   **When** they go to go through and approve or deny employees project times
+*   **Then** it will notify the employees if they need to redo it
+
+#### Scenario: Non project manager tries to approve/deny project time
+*   **Given** the employee logs onto the data base
+*   **When** they go to to the screen to approve/deny someones project time
+*   **Then** they can only see the status of their own project time
 ---
 
 ## Data Ownership
 
-- The project manager manages the different project roles in the company
+- The employees own their own project time
+- Project managers own submitted project times so they can approve them
 
 ---
 
@@ -149,8 +172,8 @@
 
 - The system MUST support information to be added
 - The system MUST support information to be edited
-- The system MUST support information to be archived
-- The system MUST limit only to a clerk or high level to be able to maintain the customers information
+- The system MUST support information to be removed
+- The system MUST limit only to editing their own time, or if they are a project manager, only employees under them
 
 ---
 
@@ -164,7 +187,8 @@
 
 - All users stories are completed
 - All the information in the table can be maintained
-- Only the clerks and high level employees can edit the information
+- The correct people can maintain the correct information
+- Project managers can approve or deny submitted project times
 
 ---
 

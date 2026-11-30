@@ -61,7 +61,7 @@
 ## Edge Cases
 
 - Empty required field → keeps the previous data for that field and alerts user that it was blank 
-- Cross-user access → they aren't able to access the maintaining company page
+- Cross-user access → they aren't able to access the maintaining projects page
 - Duplicate / invalid input → prompt info to be re-written
 
 ---
