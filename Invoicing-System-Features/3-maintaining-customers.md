@@ -5,8 +5,6 @@
 **Status:** Draft  
 **Created:** 11/23/2026 
 **Input:** This feature is for maintaining the customer of that runs the invoicing projects, so customers can see their info.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
 
 ---
 
@@ -163,7 +161,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining customers screen has a add customer button
+- maintaining customers screen has a edit button for each customer
+- maintaining customers screen has a archive customer button for each customer
+- maintaining customers screen has a list of all the customers
+- maintaining customers screen allows for the maintaince of each customer
 
 ---
 

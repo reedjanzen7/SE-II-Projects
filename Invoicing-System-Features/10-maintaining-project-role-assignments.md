@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/29/2026 
 **Input:** This feature is for maintaining the project role assignments, so what employee has which project role.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [6-maintaining-project-roles](6-maintaining-project-roles.md), [2-maintaining-employees](2-maintaining-employees.md)
 
 ---
 
@@ -153,7 +152,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining project role assignments screen has a create project role assignment
+- maintaining project role assignments screen has a edit project role assignment button
+- maintaining project role assignments screen has a archive project role assignment
+- maintaining project role assignments screen has a list of all project role assignments in a project
+- maintaining project role assignments screen allows for the maintaince of each project role assignment
 
 ---
 

@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/24/2026 
 **Input:** This feature is for maintaining the different roles of an employee.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [6-maintaining-project-roles](6-maintaining-project-roles.md)
 
 ---
 
@@ -152,7 +151,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining roles screen has a add role button
+- maintaining roles screen has a edit button for each role
+- maintaining roles screen has a archive role button for each role
+- maintaining roles screen has a list of all the roles
+- maintaining roles screen allows for the maintaince of each role
 
 ---
 

@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/25/2026 
 **Input:** This feature is for maintaining the time spent on a project.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [3-maintaining-projects](3-maintaining-projects.md), [10-maintaining-project-role-assignments](10-maintaining-project-role-assignments.md)
 
 ---
 
@@ -179,7 +178,17 @@
 
 ## Screen Requirements
 
-- 
+#### For all employees
+- employee project time screen has a add project time button
+- employee project time screen has a edit button for denyed or entered project times
+- employee project time screen has a list of all the project times for that the employee has submitted
+
+#### For project managers
+- maintaining project time screen has a add project time button for all project times in that project
+- maintaining project time screen has a edit button for all project times in that project
+- maintaining project time screen has a archive project time button for each project time in that project
+- maintaining project time screen has a list of all the project times for that project
+- maintaining project time screen allows for the maintaince of each project time
 
 ---
 

@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/25/2026 
 **Input:** This feature is for maintaining the different roles in a project.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [5-maintaining-roles](5-maintaining-roles.md), [4-maintaining-projects](4-maintaining-projects.md)
 
 ---
 
@@ -153,7 +152,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining project roles screen has a add project role button
+- maintaining project roles screen has a edit button for each project role
+- maintaining project roles screen has a archive project role button for each project role
+- maintaining project roles screen has a list of all the project roles
+- maintaining project roles screen allows for the maintaince of each project role
 
 ---
 

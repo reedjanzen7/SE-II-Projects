@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/23/2026 
 **Input:** This feature is for maintaining the employees that work at the company.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [10-maintaining-project-role-assignments](10-maintaining-project-role-assignments.md)
 
 ---
 
@@ -152,7 +151,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining employees screen has a add employee button
+- maintaining employees screen has a edit button for each employee
+- maintaining employees screen has a archive employee button for each employee
+- maintaining employees screen has a list of all the employees
+- maintaining employees screen allows for the maintaince of each employee
 
 ---
 

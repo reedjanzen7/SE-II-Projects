@@ -5,8 +5,6 @@
 **Status:** Draft  
 **Created:** 11/23/2026 
 **Input:** This feature is for mainaining the company of that runs the invoicing projects, so customers can see their info.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
 
 ---
 
@@ -153,7 +151,10 @@
 
 ## Screen Requirements
 
-- 
+- maintaining the company screen has a adding button
+- maintaining the company screen has a edit button
+- maintaining the company screen has a archiving button
+- maintaining the company screen allows for all company info to be able to be maintained
 
 ---
 

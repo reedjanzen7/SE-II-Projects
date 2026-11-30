@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/26/2026 
 **Input:** This feature is for maintaining invoices, which are sent to the customers to let them know what has gotten done.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [4-maintaining-projects](4-maintaining-projects.md), [3-maintaining-customers](3-maintaining-customers.md)
 
 ---
 
@@ -183,7 +182,18 @@
 
 ## Screen Requirements
 
-- 
+#### For project managers
+- maintaining invoices screen has a generate invoice button
+- maintaining invoices screen has a edit invoice for all invoice in that project that are pending
+- maintaining invoices screen has a list of all the invoices for that project
+
+#### For clerks and higher level employees
+- maintaining invoices screen has a approve button
+- maintaining invoices screen has a generate invoice button
+- maintaining invoices screen has a edit invoice for all invoice in that project that are not invoiced
+- maintaining invoices screen has a archive invoice button for invoice in that project
+- maintaining invoices screen has a list of all the invoices for that project
+- maintaining invoices screen allows for the maintaince of each invoice
 
 ---
 

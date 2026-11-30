@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/24/2026 
 **Input:** This feature is for maintaining the projects of that customers are paying the company to do.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [3-maintaining-customers](3-maintaining-customers.md)
 
 ---
 
@@ -161,7 +160,11 @@
 
 ## Screen Requirements
 
-- 
+- maintaining projects screen has a add project button
+- maintaining projects screen has a edit button for each project
+- maintaining projects screen has a archive project button for each project
+- maintaining projects screen has a list of all the projects
+- maintaining projects screen allows for the maintaince of each project
 
 ---
 

@@ -5,8 +5,7 @@
 **Status:** Draft  
 **Created:** 11/29/2026 
 **Input:** This feature is for maintaining invoice line items, which are are the parts of the invoice that explain what was done.
-**Depends on:** [Feature X — …](feature-X-….md)  
-**Related:** optional links to ADRs or reference docs  
+**Depends on:** [8-maintaining-invoices](8-maintaining-invoices.md)
 
 ---
 
@@ -160,7 +159,17 @@
 
 ## Screen Requirements
 
-- 
+#### For project managers
+- maintaining invoice line items screen has a create invoice line item button
+- maintaining invoice line items screen has a edit invoice line item button for all invoice line item in that invoice
+- maintaining invoice line items screen has a list of all the invoice line items for that invoice
+
+#### For clerks and higher level employees
+- maintaining invoice line items screen has a create invoice line item button
+- maintaining invoice line items screen has a edit invoice line item for all invoice line item in that invoice
+- maintaining invoice line items screen has a archive invoice line item button for all the invoice line item in that invoice
+- maintaining invoice line items screen has a list of all the invoice  line items in that invoice
+- maintaining invoice line items screen allows for the maintaince of each invoice line items
 
 ---
 
